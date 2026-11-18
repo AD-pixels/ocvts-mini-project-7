@@ -13,136 +13,28 @@
         <p>Explore some of the most amazing places around the world!</p>
     </header>
 
+    <section class="gallery-controls" aria-label="Gallery controls">
+        <div class="filter-controls" aria-label="Filter destinations">
+            <button class="control-button active" type="button" data-filter="All">All</button>
+            <button class="control-button" type="button" data-filter="Europe">Europe</button>
+            <button class="control-button" type="button" data-filter="Asia">Asia</button>
+            <button class="control-button" type="button" data-filter="Nature">Nature</button>
+            <button class="control-button" type="button" data-filter="North America">North America</button>
+        </div>
+
+        <div class="sort-controls" aria-label="Sort destinations">
+            <label for="sort-items">Sort:</label>
+            <select id="sort-items">
+                <option value="title">A-Z</option>
+                <option value="newest">Newest</option>
+                <option value="rating">Highest Rated</option>
+            </select>
+        </div>
+    </section>
+
     <!-- Main Content Grid -->
-    <main class="grid-container">
-
-        <!-- Destination 1: Paris -->
-        <div class="card">
-            <div class="card-image-container">
-                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80" alt="Paris">
-                <div class="overlay">
-                    <h2>Paris</h2>
-                    <p class="hover-text">Explore Now</p>
-                </div>
-            </div>
-            <div class="card-content">
-                <h3>Paris, France</h3>
-                <p class="description">This city is famous for its architecture, art museums, and amazing food.</p>
-                <h4>Things to Do:</h4>
-                <ul>
-                    <li>Visit the Eiffel Tower</li>
-                    <li>Walk through the Louvre Museum</li>
-                    <li>Take a boat ride on the Seine River</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Destination 2: Kyoto -->
-        <div class="card">
-            <div class="card-image-container">
-                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=600&q=80" alt="Kyoto">
-                <div class="overlay">
-                    <h2>Kyoto</h2>
-                    <p class="hover-text">Explore Now</p>
-                </div>
-            </div>
-            <div class="card-content">
-                <h3>Kyoto, Japan</h3>
-                <p class="description">Known for its classical Buddhist temples, gardens, imperial palaces, and traditional wooden houses.</p>
-                <h4>Things to Do:</h4>
-                <ul>
-                    <li>Walk through Fushimi Inari Shrine</li>
-                    <li>Explore the Arashiyama Bamboo Grove</li>
-                    <li>Visit traditional tea houses</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Destination 3: Banff -->
-        <div class="card">
-            <div class="card-image-container">
-                <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=600&q=80" alt="Banff">
-                <div class="overlay">
-                    <h2>Banff</h2>
-                    <p class="hover-text">Explore Now</p>
-                </div>
-            </div>
-            <div class="card-content">
-                <h3>Banff National Park, Canada</h3>
-                <p class="description">In the Rocky Mountains, featuring glacial lakes, cool peaks, and endless wildness.</p>
-                <h4>Things to Do:</h4>
-                <ul>
-                    <li>See Lake Louise</li>
-                    <li>Hike Johnston Canyon</li>
-                    <li>Ride the Banff Gondola</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Destination 4: Santorini -->
-        <div class="card">
-            <div class="card-image-container">
-                <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=600&q=80" alt="Santorini">
-                <div class="overlay">
-                    <h2>Santorini</h2>
-                    <p class="hover-text">Explore Now</p>
-                </div>
-            </div>
-            <div class="card-content">
-                <h3>Santorini, Greece</h3>
-                <p class="description">Famous for its views, sunsets, houses, and churches.</p>
-                <h4>Things to Do:</h4>
-                <ul>
-                    <li>Watch the sunset in Oia</li>
-                    <li>Relax on the Red Beach</li>
-                    <li>Take a catamaran cruise</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Destination 5: New York City -->
-        <div class="card">
-            <div class="card-image-container">
-                <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=600&q=80" alt="New York City skyline">
-                <div class="overlay">
-                    <h2>New York City</h2>
-                    <p class="hover-text">Explore Now</p>
-                </div>
-            </div>
-            <div class="card-content">
-                <h3>New York City, USA</h3>
-                <p class="description">Known for its iconic skyline, vibrant neighborhoods, world-class museums, and Broadway shows.</p>
-                <h4>Things to Do:</h4>
-                <ul>
-                    <li>Visit the Statue of Liberty</li>
-                    <li>Explore Central Park</li>
-                    <li>See a show on Broadway</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Destination 6: Rome -->
-        <div class="card">
-            <div class="card-image-container">
-                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=600&q=80" alt="The Colosseum in Rome">
-                <div class="overlay">
-                    <h2>Rome</h2>
-                    <p class="hover-text">Explore Now</p>
-                </div>
-            </div>
-            <div class="card-content">
-                <h3>Rome, Italy</h3>
-                <p class="description">Famous for its ancient ruins, historic piazzas, impressive architecture, and delicious cuisine.</p>
-                <h4>Things to Do:</h4>
-                <ul>
-                    <li>Tour the Colosseum</li>
-                    <li>Visit the Trevi Fountain</li>
-                    <li>Explore the Vatican Museums</li>
-                </ul>
-            </div>
-        </div>
-
-    </main>
+    <main class="grid-container" id="gallery"></main>
+    <script src="js/script.js"></script>
 
 </body>
 </html>
